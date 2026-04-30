@@ -1,18 +1,32 @@
-Description
-The Human Activity Recognition database was built from the recordings of 30 study participants performing 
-activities of daily living (ADL) while carrying a waist-mounted smartphone with embedded inertial sensors. 
-The objective is to classify activities into one of the six activities performed.
+# 🏃‍♂️ Human Activity Recognition using Smartphones
 
-The experiments have been carried out with a group of 30 volunteers within an age bracket of 19-48 years. 
-Each person performed six activities (WALKING, WALKINGUPSTAIRS, WALKINGDOWNSTAIRS, SITTING, STANDING, LAYING) 
-wearing a smartphone (Samsung Galaxy S II) on the waist. Using its embedded accelerometer and gyroscope, 
-we captured 3-axial linear acceleration and 3-axial angular velocity at a constant rate of 50Hz. 
-The experiments have been video-recorded to label the data manually. The obtained dataset has been randomly 
-partitioned into two sets, where 70% of the volunteers was selected for generating the training data and 30% the test data.
+## 📌 Overview
+This project classifies human activities (such as Walking, Sitting, Standing, etc.) based on sensor data collected from smartphones. The dataset used is the classic **UCI Human Activity Recognition database**, built from recordings of 30 participants performing Activities of Daily Living (ADL) while carrying a waist-mounted smartphone with embedded inertial sensors.
 
-The sensor signals (accelerometer and gyroscope) were pre-processed by applying noise filters and then sampled 
-in fixed-width sliding windows of 2.56 sec and 50% overlap (128 readings/window). The sensor acceleration signal, 
-which has gravitational and body motion components, was separated using a Butterworth low-pass filter into body 
-acceleration and gravity. The gravitational force is assumed to have only low frequency components, therefore a 
-filter with 0.3 Hz cutoff frequency was used. From each window, a vector of features was obtained by calculating 
-variables from the time and frequency domain.
+## 🎯 Objective
+To build a robust Machine Learning model that can accurately predict human activity using 3-axial linear acceleration and 3-axial angular velocity captured by the smartphone's accelerometer and gyroscope.
+
+## 📊 Dataset Details
+- **Activities Classified (6 Classes):** WALKING, WALKING_UPSTAIRS, WALKING_DOWNSTAIRS, SITTING, STANDING, LAYING.
+- **Sensors Used:** Accelerometer & Gyroscope (sampled at 50Hz).
+- **Features:** A 561-feature vector generated from time and frequency domain variables using sliding windows.
+
+## 🧠 My Approach & Pipeline
+1. **Data Preprocessing:** Handled missing values (if any), scaled the numerical sensor data, and prepared the feature matrix.
+2. **Exploratory Data Analysis (EDA):** Analyzed the distribution of activities to check for class imbalances and visualized feature separations.
+3. **Model Selection & Training:** Trained multiple classification models (e.g., Logistic Regression, Support Vector Machines, Random Forest) to find the best performing algorithm.
+4. **Evaluation:** Used metrics like Accuracy, Precision, Recall, and Confusion Matrix to evaluate model performance on unseen test data.
+
+## 🏆 Results
+- Successfully classified human activities with an overall accuracy of **[Your Accuracy, e.g., 95%+]**.
+- **[Optional: Add a one-liner about which model performed the best, e.g., "The Support Vector Machine (SVM) model outperformed others in distinguishing between dynamic and static activities."]**
+
+## 💻 Technologies Used
+- Python
+- Pandas & NumPy (Data Manipulation)
+- Scikit-Learn (Machine Learning Models)
+- Matplotlib & Seaborn (Data Visualization)
+- Jupyter Notebook
+
+---
+*Feel free to explore the notebook `human_activity_recognition_using_smartphone_Y.ipynb` for the complete code and visualizations!*
